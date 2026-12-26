@@ -11,11 +11,11 @@ export const me = {
 export const skills = {
   Languages: 'Core Java, C++, JavaScript',
   Frontend: 'HTML5, CSS3, React.js',
-  Backend: 'Node.js, Express.js, REST APIs, JDBC',
+  Backend: 'Node.js, JDBC',
   Database: 'MySQL',
   'Core CS': 'OOP, DBMS, Operating Systems',
   Tools: 'Git, GitHub, VS Code',
-  Practices: 'CRUD operations, Agile',
+  'Additional Technologies': 'REST APIs, CRUD Operations, Agile Methodology'
 }
 
 export const projects = [
